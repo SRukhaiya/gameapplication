@@ -33,6 +33,7 @@ return(
   
   <button className="btn btn-primary">Click</button>
   <Memo/>
+  <Cards/>
 </>
 )
 }
