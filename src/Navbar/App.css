@@ -1,0 +1,86 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+
+/* .active{
+  background-color: teal;
+  color:whitesmoke;
+  border:2px groove black;
+  font-weight: bold;
+}
+
+.inactive{
+  background-color: rgb(219, 86, 86);
+  color:"whitesmoke";
+  border:2px groove yellow;
+  font-weight: lighter;
+} */
+
+
+.box{
+  height:200px;
+  width:200px;
+  background-color: blue;
+  color:white;
+}
+
+.fade-enter{
+  opacity:0;
+}
+
+.fade-enter-active{
+  opacity: 1;
+  transition: opacity 2s ease-in;
+}
+
+.fade-exit{
+  opacity:1;
+  background-color: blueviolet;
+  transform:scale(1);
+  transform:rotate(60deg)
+}
+
+.fade-exit-active{
+  opacity:0;
+  transition:opacity 10s ease-in-out;
+}
